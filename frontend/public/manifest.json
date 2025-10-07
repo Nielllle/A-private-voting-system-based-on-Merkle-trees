@@ -1,0 +1,75 @@
+{
+  "short_name": "Голосование",
+  "name": "Приватная система голосования",
+  "description": "Безопасное и анонимное голосование с использованием криптографических технологий",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#3b82f6",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "categories": ["government", "utilities", "productivity"],
+  "lang": "ru",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Главная страница системы голосования"
+    },
+    {
+      "src": "screenshot2.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Мобильная версия"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Активные голосования",
+      "short_name": "Активные",
+      "description": "Просмотр активных сессий голосования",
+      "url": "/voting",
+      "icons": [
+        {
+          "src": "shortcut-voting.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Результаты",
+      "short_name": "Результаты",
+      "description": "Просмотр результатов голосований",
+      "url": "/results",
+      "icons": [
+        {
+          "src": "shortcut-results.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

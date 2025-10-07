@@ -1,0 +1,109 @@
+# Основные зависимости для backend
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+sqlalchemy==2.0.23
+alembic==1.13.1
+psycopg2-binary==2.9.9
+redis==5.0.1
+celery==5.3.4
+
+# Криптографические библиотеки
+cryptography==41.0.8
+pycryptodome==3.19.0
+ecdsa==0.18.0
+hashlib2==1.3.1
+merkle-tree==1.0.0
+
+# Blockchain и Web3
+web3==6.11.4
+eth-account==0.9.0
+eth-utils==2.3.0
+brownie-eth==1.20.3
+
+# Аутентификация и безопасность
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Валидация и сериализация
+marshmallow==3.20.1
+jsonschema==4.20.0
+
+# HTTP клиент и API
+httpx==0.25.2
+requests==2.31.0
+aiohttp==3.9.1
+
+# Базы данных
+asyncpg==0.29.0
+aioredis==2.0.1
+
+# Логирование и мониторинг
+loguru==0.7.2
+prometheus-client==0.19.0
+structlog==23.2.0
+
+# Тестирование
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.25.2
+factory-boy==3.3.0
+
+# Разработка
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+isort==5.12.0
+pre-commit==3.6.0
+
+# Документация
+mkdocs==1.5.3
+mkdocs-material==9.4.8
+sphinx==7.2.6
+
+# Утилиты
+python-dotenv==1.0.0
+click==8.1.7
+rich==13.7.0
+typer==0.9.0
+
+# Производительность
+uvloop==0.19.0
+orjson==3.9.10
+ujson==5.8.0
+
+# Временные зоны
+pytz==2023.3
+python-dateutil==2.8.2
+
+# Конфигурация
+pydantic-settings==2.1.0
+dynaconf==3.2.4
+
+# Очереди и задачи
+kombu==5.3.4
+flower==2.0.1
+
+# Математика и статистика
+numpy==1.25.2
+scipy==1.11.4
+statistics==1.0.3.5
+
+# Безопасность и аудит
+bandit==1.7.5
+safety==2.3.5
+
+# Docker и контейнеризация
+docker==6.1.3
+docker-compose==1.29.2
+
+# Frontend зависимости (package.json будет создан отдельно)
+# nodejs, npm, yarn будут установлены через систему
+
+# Дополнительные утилиты
+tqdm==4.66.1
+colorama==0.4.6
+tabulate==0.9.0

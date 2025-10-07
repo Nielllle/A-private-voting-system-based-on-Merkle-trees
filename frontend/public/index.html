@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Система приватного голосования на основе Merkle-деревьев" />
+    <meta name="keywords" content="голосование, приватность, blockchain, merkle tree, криптография" />
+    <meta name="author" content="Система голосования" />
+    
+    <!-- Open Graph мета-теги для социальных сетей -->
+    <meta property="og:title" content="Приватная система голосования" />
+    <meta property="og:description" content="Безопасное и анонимное голосование с использованием криптографических технологий" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="%PUBLIC_URL%" />
+    <meta property="og:image" content="%PUBLIC_URL%/og-image.png" />
+    
+    <!-- Twitter Card мета-теги -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Приватная система голосования" />
+    <meta name="twitter:description" content="Безопасное и анонимное голосование с использованием криптографических технологий" />
+    <meta name="twitter:image" content="%PUBLIC_URL%/twitter-image.png" />
+    
+    <!-- Favicon и иконки -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Предзагрузка критических ресурсов -->
+    <link rel="preload" href="%PUBLIC_URL%/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    
+    <title>Приватная система голосования</title>
+    
+    <!-- Structured Data для SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Приватная система голосования",
+      "description": "Безопасное и анонимное голосование с использованием криптографических технологий",
+      "url": "%PUBLIC_URL%",
+      "applicationCategory": "GovernmentApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "Система голосования"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <div style="text-align: center; padding: 50px; font-family: Arial, sans-serif;">
+        <h1>JavaScript необходим для работы приложения</h1>
+        <p>Пожалуйста, включите JavaScript в вашем браузере для использования системы голосования.</p>
+      </div>
+    </noscript>
+    
+    <!-- Fallback для старых браузеров -->
+    <div id="browser-support" style="display: none; text-align: center; padding: 50px; font-family: Arial, sans-serif;">
+      <h1>Ваш браузер не поддерживается</h1>
+      <p>Пожалуйста, обновите браузер до последней версии или используйте современный браузер.</p>
+      <p>Рекомендуемые браузеры: Chrome 90+, Firefox 88+, Safari 14+, Edge 90+</p>
+    </div>
+    
+    <!-- Основной контейнер приложения -->
+    <div id="root"></div>
+    
+    <!-- Скрипт для проверки поддержки браузера -->
+    <script>
+      // Проверка поддержки современных функций
+      if (!window.Promise || !window.fetch || !window.IntersectionObserver) {
+        document.getElementById('browser-support').style.display = 'block';
+        document.getElementById('root').style.display = 'none';
+      }
+      
+      // Проверка поддержки Web Crypto API
+      if (!window.crypto || !window.crypto.subtle) {
+        console.warn('Web Crypto API не поддерживается. Некоторые функции могут быть недоступны.');
+      }
+    </script>
+    
+    <!-- Service Worker для PWA (если используется) -->
+    <!--
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('%PUBLIC_URL%/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+    -->
+  </body>
+</html>
